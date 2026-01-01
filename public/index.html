@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Employee Management System</h1>
+        
+        <!-- Employee Registration Form -->
+        <div class="form-container">
+            <h2>Employee Registration Form</h2>
+            <form id="employeeForm">
+                <div class="form-group">
+                    <label for="name">Name <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile <span class="required">*</span></label>
+                    <input type="tel" id="mobile" name="mobile" required>
+                    <span class="error-message" id="mobileError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="department">Department <span class="required">*</span></label>
+                    <input type="text" id="department" name="department" required>
+                    <span class="error-message" id="departmentError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="designation">Designation <span class="required">*</span></label>
+                    <input type="text" id="designation" name="designation" required>
+                    <span class="error-message" id="designationError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="salary">Salary <span class="required">*</span></label>
+                    <input type="number" id="salary" name="salary" step="0.01" min="0" required>
+                    <span class="error-message" id="salaryError"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="submitBtn">Add Employee</button>
+                    <button type="button" id="cancelBtn" style="display: none;">Cancel</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Employee List Table -->
+        <div class="table-container">
+            <h2>Employee List</h2>
+            <div id="message" class="message"></div>
+            <table id="employeeTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Mobile</th>
+                        <th>Department</th>
+                        <th>Designation</th>
+                        <th>Salary</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="employeeTableBody">
+                    <tr>
+                        <td colspan="8" class="no-data">Loading employees...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
